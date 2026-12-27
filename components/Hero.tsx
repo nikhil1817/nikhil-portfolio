@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="mb-6 rounded-full bg-gradient-to-r from-[#C9914F]/70 to-[#7C531F]/70 p-[3px]">
           <div className="rounded-full bg-slate-950 p-1">
             <Image
-              src="/profile.jpg"
+              src="/profile.png"
               alt="Nikhil Krishnaprasad"
               width={150}
               height={150}
